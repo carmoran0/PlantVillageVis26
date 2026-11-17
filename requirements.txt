@@ -1,0 +1,9 @@
+jupyter
+nbconvert
+ipykernel
+opencv-python
+numpy
+pandas
+matplotlib
+kagglehub
+imagehash

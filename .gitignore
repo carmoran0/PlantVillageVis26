@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Proyecto PlantVillageVis26 ---
+# Dataset completo: se descarga con kagglehub desde notebooks/01 (no se versiona)
+data/raw/
+# Credenciales personales de Kaggle (nunca al repo)
+kaggle.json
+.kaggle/

@@ -10,8 +10,13 @@
 | Subconjunto | Patata: `Early_blight` 800 · `Late_blight` 800 · `healthy` 121 (1.721 imágenes, 256 × 256 px, JPEG) |
 | Ruta | B, visión clásica (dataset del Anexo 1) |
 | Tarea auditada | Segmentar las **manchas/lesiones** de la hoja. Métricas: IoU frente a una máscara manual y % de imágenes con IoU ≥ 0,5 |
-| Referencia | Máscara binaria de mancha anotada a mano (PlantVillage solo trae la clase). Se excluyen el halo clorótico, las sombras y los nervios. C1/C2 heredan la máscara de su imagen A |
+| Caso de uso | Estimar la severidad: qué porcentaje de cada hoja está dañado (área de mancha / área de hoja) |
+| Referencia | Máscara binaria de mancha anotada a mano en makesense.ai (15 imágenes, 130 polígonos), porque PlantVillage solo trae la clase. Se excluyen el halo clorótico, las sombras y los nervios. C1/C2 heredan la máscara de su imagen A. La mancha ocupa entre el 7 % y el 19 % de la hoja en A, y entre el 1 % (B05) y el 42 % (B01) en B |
 | Dossier | 10 A + 5 B, elegidas a mano, más 5 C1 + 5 C2 generadas con los parámetros fijos. `healthy` queda fuera porque su máscara estaría vacía |
+
+![Anotación manual de A01 en makesense.ai: un polígono por mancha, etiqueta "Mancha"](../reports/figures/aud_anotacion_makesense.png)
+
+*Figura (anexo): proceso de anotación de la referencia en makesense.ai (A01).*
 
 ## Problemas reales detectados en el dataset
 
@@ -47,4 +52,6 @@ Se recorrieron a mano las carpetas de Early blight y Late blight. La justificaci
   - En C2 la subexposición comprime L\* (mediana 15,5) y los impulsos negros imitan necrosis: hace falta una mediana antes de umbralizar.
 - **Perspectiva.** Las hojas enrolladas o plegadas tienen la solidez más baja (B01 0,76; B02 0,85; B04 0,89). La lesión queda escorzada o parcialmente oculta, un falso negativo que no se recupera en 2D. Los pliegues en sombra pueden dar falsos positivos.
 - **Profundidad.** Con escala y distancia fijas, la profundidad solo actúa por dos vías: la profundidad de campo en hojas no planas y las sombras propias por relieve. En el mapa de nitidez, el C1 entero queda por debajo de la nitidez de A. En A y B la nitidez varía sobre todo con la textura (manchas, nervios), sin zonas claramente fuera de foco: el desenfoque real del dataset es pequeño frente al de C1.
+- **Contraste mancha–sano (máscaras manuales).** La separabilidad de Fisher en L\* no pasa de 0,51 en ninguna de las 25 imágenes (mediana 0,09 en A); en a\* va de 1,8 a 17,3 (mediana 4,5 en A). La mancha se distingue por el color, no por la luminosidad. El caso más difícil en a\* es B03 (1,8): las manchas en la zona de sombra quedan menos pardas. El contraste ΔE\*ab cae de 19,0 en A a 13,9 en C1 y a 7,9 en C2.
+- **Precisión de la referencia.** Los polígonos tienen pocos vértices, así que el borde de referencia es aproximado en unos pocos píxeles. Eso penaliza el IoU de las manchas pequeñas (A09, B03, B05).
 - **Necrosis seca y mesa gris.** Tienen un croma parecido, y en B01 y B04 la necrosis se confunde con el fondo. Es un límite físico para cualquier segmentación por color.

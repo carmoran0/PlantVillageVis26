@@ -40,6 +40,6 @@ Si Kaggle pide login, usa tu propio `kaggle.json`. Nunca lo subas al repo.
 - [x] Dossier de 25 imágenes y `manifest.csv`
 - [x] Bloque C verificado píxel a píxel
 - [x] Exploración del dataset y análisis de escena; borrador de la página 1 en `docs/auditoria_pagina1.md`
-- [ ] **Anotación manual de las 15 máscaras** (ver `data/dossier/masks/README.md`)
+- [x] 15 máscaras de manchas anotadas a mano en makesense.ai (130 polígonos), convertidas a PNG en el cuaderno
 
 Fuente de los datos: PlantVillage (Hughes & Salathé, 2015), vía Kaggle `mohitsingh1804/plantvillage`. Uso académico.

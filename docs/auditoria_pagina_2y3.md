@@ -20,16 +20,6 @@ Trazabilidad visual de 4 casos críticos paso a paso (imagen original → imagen
 
 **Lectura.** _(5–8 líneas con vuestros números: cuánto cae el IoU de A a B, C1 y C2; qué bloque mejora con el filtrado y cuál no; si los fallos son sobre todo FN o FP, según la Fig. A2.)_
 
-**Tabla 2.** Dónde se rompe la segmentación: reparto medio de la unión (TP + FP + FN) por bloque, con filtro mediana.
-
-| Bloque | Acierto (IoU) | FN · hoja | FN · umbral | FN · morfología | FP · fondo | FP · tejido no anotado |
-|---|---|---|---|---|---|---|
-| A | __ | __ | __ | __ | __ | __ |
-| B | __ | __ | __ | __ | __ | __ |
-| C1 | __ | __ | __ | __ | __ | __ |
-| C2 | __ | __ | __ | __ | __ | __ |
-
-Las figuras de IoU por imagen (Fig. A1) y de descomposición del error (Fig. A2) están en el anexo.
 
 ## 2. Autopsia de los 4 casos críticos
 

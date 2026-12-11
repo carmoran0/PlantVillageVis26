@@ -49,22 +49,22 @@ _(Ídem.)_
 # Anexo de figuras
 
 **Fig. A1.** IoU por imagen según bloque y filtrado previo.
-![Fig. A1](figures/ejec_iou_bloques.png)
+![Fig. A1](/reports/figures/ejec_iou_bloques.png)
 
 **Fig. A2.** Descomposición del error por imagen (filtro mediana).
-![Fig. A2](figures/ejec_descomposicion_error.png)
+![Fig. A2](/reports/figures/ejec_descomposicion_error.png)
 
-**Fig. A3.** Trazabilidad del caso __.
-![Fig. A3](figures/ejec_traza___.png)
+**Fig. A3.** Trazabilidad del caso B03.
+![Fig. A3](/reports/figures/ejec_traza_B03.png)
 
-**Fig. A4.** Trazabilidad del caso __.
-![Fig. A4](figures/ejec_traza___.png)
+**Fig. A4.** Trazabilidad del caso C1_05.
+![Fig. A4](/reports/figures/ejec_traza_C1_05.png)
 
 **Fig. A5.** Trazabilidad del caso C2_01.
-![Fig. A5](figures/ejec_traza_C2_01.png)
+![Fig. A5](/reports/figures/ejec_traza_C2_01.png)
 
-**Fig. A6.** Trazabilidad del caso __.
-![Fig. A6](figures/ejec_traza___.png)
+**Fig. A6.** Trazabilidad del caso C2_03.
+![Fig. A6](/reports/figures/ejec_traza_C2_03.png)
 
 **Fig. A7.** Mapas de error de las 25 imágenes (verde acierto, rojo FP, azul FN).
-![Fig. A7](figures/ejec_mapas_error.png)
+![Fig. A7](/reports/figures/ejec_mapas_error.png)

@@ -32,6 +32,13 @@ Trazabilidad visual de 4 casos críticos paso a paso (imagen original → imagen
 | C2_01 | C2 | __ | 0,00 | 0,00 | 0,00 | Máscara de hoja |
 | __ | __ | __ | __ | __ | __ | __ |
 
+| Caso | Bloque | IoU sin filtrado | IoU mediana | Precisión | Sensibilidad | Etapa donde falla |
+|---|---|---|---|---|---|---|
+| B03 | B | 0,33 | 0,31 | — | — | Anotación / máscara de hoja (FP: tejido no anotado → mancha) |
+| C1_05 | C1 | 0,38 | 0,37 | — | — | Anotación / máscara de hoja (FP: tejido no anotado → mancha) |
+| C2_01 | C2 | 0,00 | 0,00 | 0,00 | 0,00 | Máscara de hoja |
+| C2_03 | C2 | 0,00 | 0,00 | 0,00 | 0,00 | Máscara de hoja |
+
 ### Caso 1 · __ (Bloque B) — Fig. A3
 _(Qué se ve, FP o FN, en qué etapa y por qué técnicamente, con datos de la imagen.)_
 

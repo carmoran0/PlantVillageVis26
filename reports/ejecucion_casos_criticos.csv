@@ -1,0 +1,5 @@
+id,bloque,categoria,iou,error_principal,motivo_probable,iou_ninguno,iou_mediana,iou_gaussiano
+B03,B,sombra,0.3122482470535581,fp_hoja,"Tejido no anotado clasificado como mancha (halo clorótico, nervios, borde de los polígonos)",0.3333333333333333,0.3122482470535581,0.3009241181830014
+C1_05,C1,desenfoque,0.3747522790328973,fp_hoja,"Tejido no anotado clasificado como mancha (halo clorótico, nervios, borde de los polígonos)",0.3771650408122636,0.3747522790328973,0.3718740806119447
+C2_01,C2,subexposicion_ruido,0.0,fn_hoja,La máscara de hoja deja fuera tejido enfermo (croma parecido a la mesa o comprimido por la subexposición),0.0,0.0,0.0
+C2_03,C2,subexposicion_ruido,0.0,fn_hoja,La máscara de hoja deja fuera tejido enfermo (croma parecido a la mesa o comprimido por la subexposición),0.0,0.0,0.0

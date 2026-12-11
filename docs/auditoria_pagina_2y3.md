@@ -25,19 +25,12 @@ Trazabilidad visual de 4 casos críticos paso a paso (imagen original → imagen
 
 **Tabla 3.** Casos críticos seleccionados (peor caso de B, C1, C2 y del resto), con filtro mediana.
 
-| Caso | Bloque | IoU sin filtrado | IoU mediana | Precisión | Sensibilidad | Etapa donde falla |
-|---|---|---|---|---|---|---|
-| __ | B | __ | __ | __ | __ | __ |
-| __ | C1 | __ | __ | __ | __ | __ |
-| C2_01 | C2 | __ | 0,00 | 0,00 | 0,00 | Máscara de hoja |
-| __ | __ | __ | __ | __ | __ | __ |
-
-| Caso | Bloque | IoU sin filtrado | IoU mediana | Precisión | Sensibilidad | Etapa donde falla |
-|---|---|---|---|---|---|---|
-| B03 | B | 0,33 | 0,31 | — | — | Anotación / máscara de hoja (FP: tejido no anotado → mancha) |
-| C1_05 | C1 | 0,38 | 0,37 | — | — | Anotación / máscara de hoja (FP: tejido no anotado → mancha) |
-| C2_01 | C2 | 0,00 | 0,00 | 0,00 | 0,00 | Máscara de hoja |
-| C2_03 | C2 | 0,00 | 0,00 | 0,00 | 0,00 | Máscara de hoja |
+| id | bloque | categoria | iou | error_principal | motivo_probable | iou_ninguno | iou_mediana | iou_gaussiano |
+|---|---|---|---|---|---|---|---|---|
+| B03 | B | sombra | 0.3122482470535581 | fp_hoja | Tejido no anotado clasificado como mancha (halo clorótico, nervios, borde de los polígonos) | 0.3333333333333333 | 0.3122482470535581 | 0.3009241181830014 |
+| C1_05 | C1 | desenfoque | 0.3747522790328973 | fp_hoja | Tejido no anotado clasificado como mancha (halo clorótico, nervios, borde de los polígonos) | 0.3771650408122636 | 0.3747522790328973 | 0.3718740806119447 |
+| C2_01 | C2 | subexposicion_ruido | 0.0 | fn_hoja | La máscara de hoja deja fuera tejido enfermo (croma parecido a la mesa o comprimido por la subexposición) | 0.0 | 0.0 | 0.0 |
+| C2_03 | C2 | subexposicion_ruido | 0.0 | fn_hoja | La máscara de hoja deja fuera tejido enfermo (croma parecido a la mesa o comprimido por la subexposición) | 0.0 | 0.0 | 0.0 |
 
 ### Caso 1 · __ (Bloque B) — Fig. A3
 _(Qué se ve, FP o FN, en qué etapa y por qué técnicamente, con datos de la imagen.)_

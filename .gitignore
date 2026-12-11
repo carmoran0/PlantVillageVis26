@@ -223,8 +223,13 @@ __marimo__/
 .streamlit/secrets.toml
 
 # --- Proyecto PlantVillageVis26 ---
-# Dataset completo: se descarga con kagglehub desde notebooks/01 (no se versiona)
+# Dataset completo: se descarga con kagglehub desde notebooks/auditoria_datos_escena.ipynb (no se versiona)
 data/raw/
 # Credenciales personales de Kaggle (nunca al repo)
 kaggle.json
 .kaggle/
+# Predicciones intermedias que regenera notebooks/ejecucion_segmentacion.ipynb
+data/resultados/
+# Bloqueos temporales de LibreOffice/Word
+.~lock.*
+~$*

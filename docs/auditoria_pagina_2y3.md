@@ -9,14 +9,14 @@ Trazabilidad visual de 4 casos críticos paso a paso (imagen original → imagen
 
 ## 1. Métricas por bloque, con y sin filtrado previo
 
-**Tabla 1.** IoU medio frente a las máscaras anotadas a mano y porcentaje de imágenes con IoU ≥ 0,5.
+**Tabla 1.** IoU medio frente a las máscaras anotadas a mano y porcentaje de imágenes con IoU ≥ 0,5, por bloque y filtrado previo.
 
 | Bloque | n | IoU medio · sin filtrado | % IoU ≥ 0,5 · sin filtrado | IoU medio · mediana | % IoU ≥ 0,5 · mediana | IoU medio · gaussiano | % IoU ≥ 0,5 · gaussiano |
 |---|---|---|---|---|---|---|---|
-| A – Ideales | 10 | __ | __ % | __ | __ % | __ | __ % |
-| B – Difíciles reales | 5 | __ | __ % | __ | __ % | __ | __ % |
-| C1 – Desenfoque | 5 | __ | __ % | __ | __ % | __ | __ % |
-| C2 – Subexposición + ruido | 5 | __ | __ % | __ | __ % | __ | __ % |
+| A – Ideales | 10 | 0,64 | 100 % | 0,64 | 100 % | 0,63 | 100 % |
+| B – Difíciles reales | 5 | 0,51 | 60 % | 0,50 | 60 % | 0,50 | 60 % |
+| C1 – Desenfoque | 5 | 0,50 | 60 % | 0,50 | 40 % | 0,49 | 40 % |
+| C2 – Subexposición + ruido | 5 | 0,00 | 0 % | 0,11 | 0 % | 0,09 | 0 % |
 
 **Lectura.** _(5–8 líneas con vuestros números: cuánto cae el IoU de A a B, C1 y C2; qué bloque mejora con el filtrado y cuál no; si los fallos son sobre todo FN o FP, según la Fig. A2.)_
 
